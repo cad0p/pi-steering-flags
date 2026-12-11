@@ -12,8 +12,8 @@ importers:
         specifier: ^2.3.14
         version: 2.5.7
       '@cad0p/pi-steering':
-        specifier: 0.2.0-20261209.0
-        version: 0.2.0-20261209.0(@earendil-works/pi-coding-agent@0.84.1(ws@8.21.3)(zod@4.4.3))
+        specifier: 0.2.0-20261211.0
+        version: 0.2.0-20261211.0(@earendil-works/pi-coding-agent@0.84.1(ws@8.21.3)(zod@4.4.3))
       '@cad0p/unbash-walker':
         specifier: ^0.1.0
         version: 0.1.0
@@ -193,8 +193,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@cad0p/pi-steering@0.2.0-20261209.0':
-    resolution: {integrity: sha512-knW40YA9m43SnLZ9aNr7pPgpDisoHFvxeU2BNypiSJ5nO9s5y+t/ULlBXtkPlY0c71Z0B1+4xCZK6tt0NRMBUg==}
+  '@cad0p/pi-steering@0.2.0-20261211.0':
+    resolution: {integrity: sha512-X9HO6R3y/YgxJY6TNrJ7Sm40jzOMeZUv/HHhifOb4tZ6VSZW4xh5E1WnIYFE8Heze18rchnlSDdDBRxBn8h/Ig==}
     engines: {node: '>=22.19.0'}
     hasBin: true
     peerDependencies:
@@ -204,8 +204,8 @@ packages:
     resolution: {integrity: sha512-DVtmALxhJDd2PegCgQ8tPzd8kpb8WuILRhi5a1bTwJyrqb9GQTs6V3t3/SVogcNeoNY+AVdR4RPM+qv0bwTmbg==}
     engines: {node: '>=22'}
 
-  '@cad0p/unbash-walker@0.1.0-20260904.0':
-    resolution: {integrity: sha512-FWstcWAriXgYnLJZcyj1E2ExRvYDku3CARRorQX1ROVFRjbjfN4QaiQ1LumpXbPa4MtoZAAqnX+yc1m2LM8ZUw==}
+  '@cad0p/unbash-walker@0.1.0-20261211.0':
+    resolution: {integrity: sha512-1REB8KTly1Pn+A5MDU5vll4E1BStiT5N1P3gS+zZsGFepJWKcRLvWsKPBpJyi8JxBN/N/Kwj6rC4x8hxGcUtQg==}
     engines: {node: '>=22'}
 
   '@earendil-works/pi-agent-core@0.84.1':
@@ -959,9 +959,9 @@ snapshots:
   '@biomejs/cli-win32-x64@2.5.7':
     optional: true
 
-  '@cad0p/pi-steering@0.2.0-20261209.0(@earendil-works/pi-coding-agent@0.84.1(ws@8.21.3)(zod@4.4.3))':
+  '@cad0p/pi-steering@0.2.0-20261211.0(@earendil-works/pi-coding-agent@0.84.1(ws@8.21.3)(zod@4.4.3))':
     dependencies:
-      '@cad0p/unbash-walker': 0.1.0-20260904.0
+      '@cad0p/unbash-walker': 0.1.0-20261211.0
       '@earendil-works/pi-coding-agent': 0.84.1(ws@8.21.3)(zod@4.4.3)
       jiti: 2.7.0
       unbash: 3.0.0
@@ -970,7 +970,7 @@ snapshots:
     dependencies:
       unbash: 3.0.0
 
-  '@cad0p/unbash-walker@0.1.0-20260904.0':
+  '@cad0p/unbash-walker@0.1.0-20261211.0':
     dependencies:
       unbash: 4.0.11
 
